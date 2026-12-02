@@ -9,7 +9,7 @@ from langgraph.graph import StateGraph, START, END
 from langgraph.checkpoint.memory import InMemorySaver
 
 
-# ---------- 模型与工具（沿用 test1.py）----------
+# ---------- 模型与工具----------
 model = ChatOpenAI(model="qwen3.8-max",api_key="sk-ws-H.XHYMRPY.OHHZ.MEUCIQDCpeuxuUWWKMhA2bg-thGX9815xP7Yvx_5svEGW4TKoQIgDZAEOctMuNHT7rLLJb6SSTDEiJZDphcwsl5ojUxdoKM",base_url="https://cn-beijing.maas.qianwenaiapi.com/compatible-mode/v1",
                     temperature=1.2,
                     top_p=0.9,
